@@ -1,8 +1,11 @@
-plugins { id 'com.android.application' }
+plugins {
+    id 'com.android.application'
+}
 
 android {
     namespace 'com.samsunspor.kostebekavcisi'
     compileSdk 35
+
     defaultConfig {
         applicationId 'com.samsunspor.kostebekavcisi'
         minSdk 26
